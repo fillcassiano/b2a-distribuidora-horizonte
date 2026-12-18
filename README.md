@@ -1,11 +1,11 @@
-# Projeto Piloto Distribuidora — Empresa de Agentes de IA (B2A)
+# Projeto Piloto Distribuidora: Empresa de Agentes de IA (B2A)
 
 **Conceito:** a B2A cria agentes de IA que as empresas **contratam** para
 trabalhar dentro delas, como funcionários digitais. Este projeto constrói e
 valida, primeiro dentro de casa, a operação de uma distribuidora rodada por
-agentes — para só depois vender o mesmo pacote, já provado, a clientes reais.
+agentes, para só depois vender o mesmo pacote, já provado, a clientes reais.
 
-**Empresa-modelo: Distribuidora Horizonte — fictícia do início ao fim.**
+**Empresa-modelo: Distribuidora Horizonte, fictícia do início ao fim.**
 Todos os dados deste repositório são **sintéticos**, gerados por script para
 teste (catálogo, estoque, vendas, fornecedores e clientes inventados).
 Nenhum nome, preço ou número vem de empresa real.
@@ -15,12 +15,12 @@ Nenhum nome, preço ou número vem de empresa real.
 | Peça | Estado |
 |---|---|
 | Fundação de Dados (dataset sintético + gabarito de erros plantados) | ✔ pronta e reprodutível |
-| **Agente 01 — Ruptura e Estoque Mínimo** | ✔ construído e **validado** (8/8 rupturas do gabarito, 0 inventadas) |
-| **Agente 02 — Previsão e Reposição** | ✔ construído e **validado** (16/16 alertas do Agente 01 com sugestão, quantidades 16/16 pela fórmula) |
-| **Agente 03 — Cotação** | ✔ construído e **validado** (16/16 itens cotados, custo total recomendado R$ 176.069,42, sem concorrentes na base atual) |
-| **Agente 04 — Pedidos de Compra** | ✔ construído e **validado** (cenário simulado de aprovação: 7 pedidos, 15 itens aprovados, BEB-007 recusado, total geral R$ 173.163,14) |
-| **Agente 05 — Atendimento ao Lojista** | ✔ construído e **validado** (12 mensagens simuladas: 10 respondidas só com fatos da base, 2 encaminhadas para humano, 3 clientes inativos sinalizados) |
-| **Agente 06 — Gerente Orquestrador** | ✔ construído e **validado** (cadeia 01→02→03→04 conferida etapa a etapa; consolidado fiel às 4 fontes; falha em qualquer etapa = sem consolidado) |
+| **Agente 01, Ruptura e Estoque Mínimo** | ✔ construído e **validado** (8/8 rupturas do gabarito, 0 inventadas) |
+| **Agente 02, Previsão e Reposição** | ✔ construído e **validado** (16/16 alertas do Agente 01 com sugestão, quantidades 16/16 pela fórmula) |
+| **Agente 03, Cotação** | ✔ construído e **validado** (16/16 itens cotados, custo total recomendado R$ 176.069,42, sem concorrentes na base atual) |
+| **Agente 04, Pedidos de Compra** | ✔ construído e **validado** (cenário simulado de aprovação: 7 pedidos, 15 itens aprovados, BEB-007 recusado, total geral R$ 173.163,14) |
+| **Agente 05, Atendimento ao Lojista** | ✔ construído e **validado** (12 mensagens simuladas: 10 respondidas só com fatos da base, 2 encaminhadas para humano, 3 clientes inativos sinalizados) |
+| **Agente 06, Gerente Orquestrador** | ✔ construído e **validado** (cadeia 01→02→03→04 conferida etapa a etapa; consolidado fiel às 4 fontes; falha em qualquer etapa = sem consolidado) |
 | **Piloto completo** | ✔ **6 agentes construídos e validados** |
 | Outros 13 agentes do mapa completo | backlog (ver `CLAUDE.md`) |
 
@@ -50,12 +50,12 @@ distribuidora-horizonte/
 │   ├── clientes.csv           40 lojistas
 │   ├── aprovacao_cotacao.csv  decisão humana sobre a cotação (entrada do Agente 04; cenário atual é simulação rotulada)
 │   ├── mensagens_simuladas.csv  mensagens de lojistas simuladas (entrada do Agente 05; sem canal real no piloto)
-│   ├── gabarito_agente_05.md  casos plantados do Agente 05 — o agente NUNCA lê este arquivo
+│   ├── gabarito_agente_05.md  casos plantados do Agente 05, o agente NUNCA lê este arquivo
 │   ├── estoque.csv            posição atual por SKU (entrada do Agente 01)
 │   ├── vendas.csv             90 dias de vendas
 │   ├── transito.csv           pedidos a caminho (entrada do Agente 01)
 │   ├── contagem_fisica_simulada.csv  material do futuro agente de inventário
-│   └── gabarito_validacao.md  erros plantados — o agente NUNCA lê este arquivo
+│   └── gabarito_validacao.md  erros plantados, o agente NUNCA lê este arquivo
 ├── agentes/
 │   ├── agente_01_ruptura.py   Agente 01 (somente biblioteca padrão do Python)
 │   ├── agente_02_reposicao.py Agente 02 (somente biblioteca padrão do Python)
@@ -86,10 +86,10 @@ exceção) e `--saida ARQUIVO`.
 
 ## Como a validação funciona
 
-O gerador planta erros de propósito — 8 rupturas, itens abaixo do mínimo,
+O gerador planta erros de propósito, 8 rupturas, itens abaixo do mínimo,
 2 itens parados, 3 sem mínimo cadastrado, 2 fornecedores cronicamente
 atrasados, 5 clientes inativos, 2 itens abaixo do custo, 3 divergências de
-inventário — e registra tudo no gabarito. Cada agente roda contra a base e o
+inventário, e registra tudo no gabarito. Cada agente roda contra a base e o
 resultado é conferido item a item contra o gabarito: **alvo é número, não
 impressão**. Agente reprovado não avança: corrige-se a regra, nunca o critério.
 
@@ -97,7 +97,7 @@ impressão**. Agente reprovado não avança: corrige-se a regra, nunca o critér
 
 Fundação de Dados → **01 Ruptura e Estoque Mínimo** ✔ → **02 Previsão e
 Reposição** ✔ → **03 Cotação** ✔ → **04 Pedidos de Compra** ✔ → **05
-Atendimento ao Lojista** ✔ → **06 Gerente Orquestrador** ✔ — **piloto
+Atendimento ao Lojista** ✔ → **06 Gerente Orquestrador** ✔, **piloto
 completo**. Cada agente consome a saída do anterior; a ordem segue as
 dependências, não a preferência.
 
@@ -105,17 +105,17 @@ dependências, não a preferência.
 
 Dado sintético prova lógica, fluxo e clareza da saída. **Não** prova
 integração com ERP de cliente, economia em operação real nem comportamento
-com dado real incompleto — essas provas pertencem ao diagnóstico e à
+com dado real incompleto, essas provas pertencem ao diagnóstico e à
 implantação em cada cliente. Sem ERP aqui de propósito: CSV é a "fonte
 oficial"; se a regra funciona no dado cru, a integração depois é tradução.
 
 ## Publicação
 
 Este projeto vira portfólio (GitHub e LinkedIn) **somente depois de
-validado**, na fase de vitrine do plano — primeiro valida, depois publica.
+validado**, na fase de vitrine do plano, primeiro valida, depois publica.
 
 ---
 
-*Projeto de Felipe Cassiano Vieira — B2A Agentes de IA. Piloto iniciado em
+*Projeto de Felipe Cassiano Vieira, B2A Agentes de IA. Piloto iniciado em
 18/12/2026 a partir do blueprint "Projeto Piloto Distribuidora" e do mapa de
 19 agentes da distribuidora (18/12/2026).*
