@@ -1,0 +1,121 @@
+sku,descricao,familia,unidade,giro,custo,preco_tabela,estoque_minimo,fornecedor_id
+ALI-001,Arroz branco 5kg Vale Verde,Alimentos Básicos,cx,alto,25.24,34.84,154,F04
+ALI-002,Arroz integral 1kg Monte Claro,Alimentos Básicos,cx,medio,24.32,32.02,70,F01
+ALI-003,Feijão carioca 1kg,Alimentos Básicos,fd,alto,22.28,30.12,156,F09
+ALI-004,Feijão preto 1kg,Alimentos Básicos,pct,alto,4.88,6.92,110,F07
+ALI-005,Açúcar cristal 1kg,Alimentos Básicos,pct,alto,10.71,15.24,215,F11
+ALI-006,Açúcar refinado 1kg,Alimentos Básicos,pct,alto,5.57,7.75,360,F04
+ALI-007,Sal refinado 1kg Boa Praça,Alimentos Básicos,fd,baixo,27.41,38.34,40,F11
+ALI-008,Farinha de trigo 1kg,Alimentos Básicos,fd,baixo,23.27,29.13,13,F04
+ALI-009,Farinha de mandioca 1kg Três Irmãos,Alimentos Básicos,pct,alto,25.96,33.08,264,F07
+ALI-010,Macarrão espaguete 500g,Alimentos Básicos,fd,alto,24.61,35.46,182,F11
+ALI-011,Macarrão parafuso 500g Boa Praça,Alimentos Básicos,un,baixo,16.41,23.53,12,F02
+ALI-012,Óleo de soja 900ml Rio Doce,Alimentos Básicos,pct,medio,11.64,16.21,84,F05
+ALI-013,Café torrado e moído 500g Serra Azul,Alimentos Básicos,cx,alto,13.90,18.35,258,F10
+ALI-014,Leite em pó 400g,Alimentos Básicos,cx,alto,24.20,33.26,189,F07
+ALI-015,Fubá de milho 1kg,Alimentos Básicos,pct,medio,16.86,20.77,160,F10
+ALI-016,Aveia em flocos 500g Rio Doce,Alimentos Básicos,cx,medio,13.15,18.48,90,F08
+ALI-017,Molho de tomate 340g,Alimentos Básicos,cx,medio,19.89,26.22,136,F09
+ALI-018,Extrato de tomate 350g Vale Verde,Alimentos Básicos,pct,medio,18.48,22.27,81,F01
+ALI-019,Milho verde em conserva 170g Três Irmãos,Alimentos Básicos,pct,alto,27.60,37.12,210,F12
+ALI-020,Sardinha em lata 125g,Alimentos Básicos,un,medio,15.36,19.14,112,F07
+BEB-001,Refrigerante cola 2L,Bebidas,un,alto,36.48,49.90,160,F08
+BEB-002,Refrigerante guaraná 2L,Bebidas,fd,alto,21.71,28.73,245,F10
+BEB-003,Refrigerante laranja 2L,Bebidas,fd,baixo,40.30,52.20,65,F08
+BEB-004,"Água mineral sem gás 1,5L",Bebidas,cx,alto,12.25,16.56,336,F08
+BEB-005,Água mineral sem gás 500ml Vale Verde,Bebidas,fd,alto,13.93,17.46,140,F12
+BEB-006,Suco néctar 1L Vale Verde,Bebidas,fd,alto,10.81,13.97,224,F07
+BEB-007,Refresco em pó 25g Boa Praça,Bebidas,cx,baixo,26.91,36.81,65,F07
+BEB-008,Cerveja pilsen lata 350ml,Bebidas,fd,baixo,42.97,55.57,70,F04
+BEB-009,Cerveja pilsen long neck 355ml,Bebidas,fd,alto,22.63,29.08,312,F03
+BEB-010,Bebida energética 250ml,Bebidas,un,baixo,24.73,35.24,70,F11
+BEB-011,Água de coco 1L Monte Claro,Bebidas,cx,medio,39.21,48.19,100,F06
+BEB-012,Chá mate pronto 1L,Bebidas,fd,baixo,17.99,24.88,48,F01
+BEB-013,Isotônico 500ml,Bebidas,un,medio,3.77,5.42,,F01
+BEB-014,Vinho tinto suave 750ml Três Irmãos,Bebidas,un,baixo,10.17,12.06,22,F10
+BEB-015,Cachaça 965ml,Bebidas,un,baixo,21.73,27.14,33,F03
+BEB-016,Refrigerante cola lata 350ml,Bebidas,fd,baixo,6.20,7.36,42,F07
+BEB-017,Suco néctar 200ml,Bebidas,cx,baixo,10.13,13.57,20,F11
+BEB-018,Água com gás 500ml,Bebidas,cx,medio,6.77,9.79,54,F02
+BEB-019,Vinho branco 750ml Boa Praça,Bebidas,fd,medio,16.34,23.03,91,F12
+BEB-020,Espumante 660ml,Bebidas,fd,alto,9.16,12.10,266,F08
+HIG-001,Sabonete em barra 90g Monte Claro,Higiene Pessoal,pct,medio,26.12,32.71,63,F08
+HIG-002,Shampoo 350ml Vale Verde,Higiene Pessoal,cx,medio,24.05,30.56,117,F05
+HIG-003,Condicionador 350ml,Higiene Pessoal,pct,alto,31.05,42.52,130,F02
+HIG-004,Creme dental 90g,Higiene Pessoal,fd,alto,15.41,20.49,200,F08
+HIG-005,Escova dental macia,Higiene Pessoal,cx,baixo,5.07,6.29,24,F08
+HIG-006,Fio dental 50m Monte Claro,Higiene Pessoal,cx,medio,13.34,19.33,126,F05
+HIG-007,Desodorante aerossol 150ml Três Irmãos,Higiene Pessoal,fd,alto,5.98,7.37,126,F05
+HIG-008,Desodorante roll-on 50ml,Higiene Pessoal,cx,medio,34.23,45.24,70,F04
+HIG-009,Papel higiênico pacote 4 rolos Serra Azul,Higiene Pessoal,cx,alto,11.97,16.41,154,F12
+HIG-010,Papel higiênico pacote 12 rolos,Higiene Pessoal,fd,baixo,23.05,31.88,10,F08
+HIG-011,Absorvente pacote 8un,Higiene Pessoal,fd,medio,8.08,9.65,91,F08
+HIG-012,Fralda infantil pacote M Vale Verde,Higiene Pessoal,un,alto,22.77,27.20,154,F09
+HIG-013,Fralda geriátrica pacote G Monte Claro,Higiene Pessoal,cx,baixo,22.01,30.67,28,F10
+HIG-014,Álcool em gel 500ml,Higiene Pessoal,pct,baixo,12.08,16.28,50,F11
+HIG-015,Sabonete líquido 250ml Monte Claro,Higiene Pessoal,fd,alto,23.79,29.08,115,F12
+HIG-016,Aparelho de barbear 2 lâminas,Higiene Pessoal,fd,medio,11.61,14.43,153,F02
+HIG-017,Creme de barbear 65g Rio Doce,Higiene Pessoal,pct,medio,32.49,45.25,128,F11
+HIG-018,Hidratante corporal 200ml,Higiene Pessoal,cx,alto,10.77,13.12,114,F08
+HIG-019,Protetor solar FPS30 120ml Rio Doce,Higiene Pessoal,un,alto,24.73,33.85,208,F07
+HIG-020,Enxaguante bucal 250ml,Higiene Pessoal,cx,medio,21.92,26.02,63,F10
+LIM-001,Detergente líquido 500ml,Limpeza,pct,alto,17.25,22.55,304,F10
+LIM-002,Sabão em pó 1kg Boa Praça,Limpeza,un,medio,18.38,26.50,,F03
+LIM-003,Sabão líquido 2L Boa Praça,Limpeza,cx,alto,16.03,20.16,150,F06
+LIM-004,Amaciante 2L,Limpeza,fd,alto,17.56,24.82,220,F07
+LIM-005,Água sanitária 1L,Limpeza,pct,alto,12.61,17.00,264,F05
+LIM-006,Desinfetante 1L Três Irmãos,Limpeza,pct,medio,20.59,26.73,170,F12
+LIM-007,Álcool líquido 70% 1L,Limpeza,un,alto,13.24,17.60,120,F08
+LIM-008,Esponja multiuso pacote 3un,Limpeza,fd,baixo,15.13,18.48,42,F08
+LIM-009,Limpador multiuso 500ml,Limpeza,pct,baixo,7.25,9.63,44,F02
+LIM-010,Sabão em barra pacote 5un,Limpeza,cx,alto,17.91,23.14,301,F12
+LIM-011,Palha de aço pacote 8un Monte Claro,Limpeza,cx,alto,13.95,20.22,198,F06
+LIM-012,Saco de lixo 30L pacote 20un,Limpeza,pct,medio,13.10,17.07,88,F10
+LIM-013,Saco de lixo 100L pacote 10un,Limpeza,fd,alto,19.19,24.77,224,F07
+LIM-014,Vassoura de piaçava,Limpeza,pct,baixo,17.95,24.34,26,F09
+LIM-015,Rodo de madeira 40cm,Limpeza,fd,baixo,8.97,10.83,40,F01
+LIM-016,Pano de chão alvejado Boa Praça,Limpeza,cx,medio,10.49,14.23,56,F10
+LIM-017,Balde plástico 10L,Limpeza,fd,medio,15.17,21.39,160,F09
+LIM-018,Desengordurante 500ml,Limpeza,fd,alto,3.83,5.17,162,F02
+LIM-019,Limpa-vidros 500ml,Limpeza,un,baixo,16.23,19.59,24,F06
+LIM-020,Inseticida aerossol 300ml,Limpeza,pct,baixo,8.22,10.53,22,F03
+SNA-001,Biscoito recheado 130g Rio Doce,Snacks e Biscoitos,pct,alto,11.67,14.98,234,F04
+SNA-002,Biscoito cream cracker 400g,Snacks e Biscoitos,pct,medio,5.91,7.38,60,F02
+SNA-003,Biscoito maisena 400g,Snacks e Biscoitos,fd,medio,7.40,9.91,160,F05
+SNA-004,Salgadinho de milho 100g,Snacks e Biscoitos,cx,alto,8.03,10.52,200,F12
+SNA-005,Batata chips 120g,Snacks e Biscoitos,un,alto,17.64,23.95,130,F10
+SNA-006,Amendoim torrado 500g Vale Verde,Snacks e Biscoitos,cx,medio,15.29,21.77,81,F11
+SNA-007,Chocolate em barra 90g,Snacks e Biscoitos,un,baixo,14.23,13.38,20,F05
+SNA-008,Caixa de bombom 250g,Snacks e Biscoitos,cx,baixo,2.34,2.99,20,F12
+SNA-009,Bala sortida pacote 600g,Snacks e Biscoitos,cx,medio,5.05,7.03,,F08
+SNA-010,Goma de mascar display 100un,Snacks e Biscoitos,pct,baixo,6.58,9.31,13,F04
+SNA-011,Pipoca para micro-ondas 100g Monte Claro,Snacks e Biscoitos,un,baixo,13.53,19.55,60,F05
+SNA-012,Torrada integral 160g,Snacks e Biscoitos,cx,medio,9.17,12.49,144,F02
+SNA-013,Barra de cereal 25g,Snacks e Biscoitos,pct,medio,9.44,12.72,126,F11
+SNA-014,Castanha de caju 200g Serra Azul,Snacks e Biscoitos,un,alto,15.15,21.60,216,F05
+SNA-015,Bolo pronto 300g Boa Praça,Snacks e Biscoitos,fd,baixo,3.68,4.58,55,F10
+SNA-016,Rosquinha de leite 300g,Snacks e Biscoitos,cx,medio,4.30,5.56,70,F01
+SNA-017,Biscoito wafer 120g Três Irmãos,Snacks e Biscoitos,cx,medio,5.32,6.92,81,F09
+SNA-018,Cookies 150g,Snacks e Biscoitos,fd,baixo,12.25,14.66,33,F02
+SNA-019,Goiabada 300g,Snacks e Biscoitos,pct,medio,12.20,16.36,42,F03
+SNA-020,Doce de leite 400g,Snacks e Biscoitos,pct,baixo,5.12,7.19,55,F06
+UTI-001,Copo descartável 200ml pacote 100un,Utilidades e Descartáveis,cx,baixo,20.14,27.01,33,F03
+UTI-002,Prato descartável pacote 10un,Utilidades e Descartáveis,un,alto,21.93,26.66,174,F03
+UTI-003,Garfo descartável pacote 50un Boa Praça,Utilidades e Descartáveis,un,alto,4.92,6.36,105,F08
+UTI-004,Guardanapo de papel pacote 50un Serra Azul,Utilidades e Descartáveis,un,medio,23.74,28.29,144,F08
+UTI-005,Papel toalha pacote 2 rolos,Utilidades e Descartáveis,cx,baixo,11.80,14.27,40,F10
+UTI-006,Papel alumínio rolo 30m Rio Doce,Utilidades e Descartáveis,cx,alto,4.90,6.61,252,F08
+UTI-007,Filme de PVC rolo 15m Vale Verde,Utilidades e Descartáveis,fd,medio,11.89,16.58,56,F06
+UTI-008,Pilha alcalina AA pacote 4un Boa Praça,Utilidades e Descartáveis,cx,baixo,11.17,15.38,39,F03
+UTI-009,Pilha alcalina AAA pacote 4un Três Irmãos,Utilidades e Descartáveis,cx,medio,12.91,15.55,49,F03
+UTI-010,Lâmpada LED 9W Três Irmãos,Utilidades e Descartáveis,fd,medio,15.49,20.63,77,F12
+UTI-011,Vela branca pacote 8un Monte Claro,Utilidades e Descartáveis,pct,alto,8.62,10.90,126,F02
+UTI-012,Caixa de fósforos grande,Utilidades e Descartáveis,un,alto,14.79,17.91,156,F10
+UTI-013,Isqueiro grande,Utilidades e Descartáveis,cx,baixo,21.08,19.82,24,F06
+UTI-014,Cola instantânea 20g Três Irmãos,Utilidades e Descartáveis,un,alto,6.17,7.52,312,F02
+UTI-015,Fita adesiva 45mm Três Irmãos,Utilidades e Descartáveis,cx,medio,6.95,8.99,88,F10
+UTI-016,Bobina de saco plástico 500un,Utilidades e Descartáveis,cx,medio,22.32,27.28,105,F08
+UTI-017,Marmita de alumínio pacote 10un,Utilidades e Descartáveis,un,medio,13.17,17.11,80,F06
+UTI-018,Palito dental caixa 200un Monte Claro,Utilidades e Descartáveis,un,medio,8.51,11.60,117,F01
+UTI-019,Carvão vegetal 3kg Serra Azul,Utilidades e Descartáveis,un,alto,23.74,32.93,294,F08
+UTI-020,Gelo em cubos 5kg,Utilidades e Descartáveis,cx,medio,6.04,7.75,136,F02

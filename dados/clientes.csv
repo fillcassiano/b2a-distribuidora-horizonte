@@ -1,0 +1,41 @@
+cliente_id,nome,bairro,perfil,tabela,limite_credito,frequencia_media_dias,ultima_compra
+C01,Mercadinho Bom Preço,São Cristóvão,mercearia,B,12000,6,2026-12-17
+C02,Empório Central,São Cristóvão,minimercado,B,3000,5,2026-12-17
+C03,Mercearia do Bairro,Boa Vista,conveniência,B,3000,5,2026-12-17
+C04,Mercado Família,Boa Vista,mercearia,C,12000,8,2026-12-17
+C05,Empório São José,Industrial,mercearia,B,5000,5,2026-12-17
+C06,Mercadinho Estrela,Alto da Serra,minimercado,C,12000,8,2026-12-17
+C07,Mercearia Três Poderes,Vila Nova,minimercado,B,3000,2,2026-11-07
+C08,Mercado Novo Horizonte,Vila Nova,minimercado,A,12000,3,2026-12-17
+C09,Empório da Praça,Industrial,minimercado,B,20000,2,2026-12-17
+C10,Mercadinho União,Jardim das Flores,minimercado,C,8000,7,2026-12-17
+C11,Mercearia Vitória,Santa Rosa,mercearia,B,3000,6,2026-12-17
+C12,Mercado Santa Rosa,Vila Nova,minimercado,A,8000,5,2026-12-17
+C13,Empório do Vale,Vila Nova,minimercado,C,3000,7,2026-12-17
+C14,Mercadinho Esperança,Jardim das Flores,conveniência,B,5000,2,2026-12-17
+C15,Mercearia Progresso,Jardim das Flores,mercearia,C,12000,3,2026-10-29
+C16,Mercado Boa Vista,Vila Nova,mercearia,C,12000,4,2026-12-17
+C17,Empório Mineiro,Santa Rosa,mercearia,C,5000,6,2026-12-17
+C18,Mercadinho Paraíso,Boa Vista,conveniência,C,12000,3,2026-12-17
+C19,Mercearia São Paulo,Jardim das Flores,conveniência,A,20000,5,2026-12-17
+C20,Mercado Central do Sul,Centro,mercearia,C,3000,5,2026-12-17
+C21,Empório Primavera,Centro,conveniência,A,20000,5,2026-12-17
+C22,Mercadinho Alvorada,Industrial,mercearia,C,5000,9,2026-12-17
+C23,Mercearia Santo Antônio,Industrial,conveniência,A,3000,3,2026-11-07
+C24,Mercado Rio Claro,Boa Vista,conveniência,B,12000,2,2026-12-17
+C25,Empório das Palmeiras,Jardim das Flores,mercearia,B,8000,3,2026-12-17
+C26,Mercadinho Sol Nascente,São Cristóvão,minimercado,B,5000,8,2026-12-17
+C27,Mercearia União do Sul,Industrial,mercearia,A,12000,3,2026-12-17
+C28,Mercado Bela Vista,Centro,mercearia,A,5000,8,2026-12-17
+C29,Empório Tradição,São Cristóvão,conveniência,A,5000,8,2026-12-17
+C30,Mercadinho Ouro Verde,Santa Rosa,conveniência,B,8000,8,2026-12-17
+C31,Mercearia Nova Era,Industrial,mercearia,A,8000,5,2026-11-01
+C32,Mercado do Povo,Centro,minimercado,B,3000,2,2026-12-17
+C33,Empório Casa Grande,Vila Nova,mercearia,C,3000,4,2026-12-17
+C34,Mercadinho Jardim,Jardim das Flores,minimercado,A,12000,3,2026-12-17
+C35,Mercearia Alto da Serra,São Cristóvão,minimercado,C,3000,3,2026-12-17
+C36,Mercado Ponte Alta,Boa Vista,conveniência,A,8000,5,2026-12-17
+C37,Empório Vila Rica,Vila Nova,minimercado,C,8000,9,2026-12-17
+C38,Mercadinho Beira Rio,Jardim das Flores,mercearia,B,20000,3,2026-11-02
+C39,Mercearia Campos,São Cristóvão,minimercado,B,5000,7,2026-12-17
+C40,Mercado Vista Alegre,São Cristóvão,conveniência,B,5000,9,2026-12-17

@@ -1,0 +1,121 @@
+sku,descricao,familia,estoque_atual,estoque_minimo,giro,unidade
+ALI-001,Arroz branco 5kg Vale Verde,Alimentos Básicos,435,154,alto,cx
+ALI-002,Arroz integral 1kg Monte Claro,Alimentos Básicos,244,70,medio,cx
+ALI-003,Feijão carioca 1kg,Alimentos Básicos,0,156,alto,fd
+ALI-004,Feijão preto 1kg,Alimentos Básicos,0,110,alto,pct
+ALI-005,Açúcar cristal 1kg,Alimentos Básicos,517,215,alto,pct
+ALI-006,Açúcar refinado 1kg,Alimentos Básicos,937,360,alto,pct
+ALI-007,Sal refinado 1kg Boa Praça,Alimentos Básicos,81,40,baixo,fd
+ALI-008,Farinha de trigo 1kg,Alimentos Básicos,43,13,baixo,fd
+ALI-009,Farinha de mandioca 1kg Três Irmãos,Alimentos Básicos,552,264,alto,pct
+ALI-010,Macarrão espaguete 500g,Alimentos Básicos,543,182,alto,fd
+ALI-011,Macarrão parafuso 500g Boa Praça,Alimentos Básicos,33,12,baixo,un
+ALI-012,Óleo de soja 900ml Rio Doce,Alimentos Básicos,111,84,medio,pct
+ALI-013,Café torrado e moído 500g Serra Azul,Alimentos Básicos,684,258,alto,cx
+ALI-014,Leite em pó 400g,Alimentos Básicos,372,189,alto,cx
+ALI-015,Fubá de milho 1kg,Alimentos Básicos,313,160,medio,pct
+ALI-016,Aveia em flocos 500g Rio Doce,Alimentos Básicos,223,90,medio,cx
+ALI-017,Molho de tomate 340g,Alimentos Básicos,0,136,medio,cx
+ALI-018,Extrato de tomate 350g Vale Verde,Alimentos Básicos,169,81,medio,pct
+ALI-019,Milho verde em conserva 170g Três Irmãos,Alimentos Básicos,65,210,alto,pct
+ALI-020,Sardinha em lata 125g,Alimentos Básicos,321,112,medio,un
+BEB-001,Refrigerante cola 2L,Bebidas,434,160,alto,un
+BEB-002,Refrigerante guaraná 2L,Bebidas,805,245,alto,fd
+BEB-003,Refrigerante laranja 2L,Bebidas,209,65,baixo,fd
+BEB-004,"Água mineral sem gás 1,5L",Bebidas,661,336,alto,cx
+BEB-005,Água mineral sem gás 500ml Vale Verde,Bebidas,356,140,alto,fd
+BEB-006,Suco néctar 1L Vale Verde,Bebidas,342,224,alto,fd
+BEB-007,Refresco em pó 25g Boa Praça,Bebidas,45,65,baixo,cx
+BEB-008,Cerveja pilsen lata 350ml,Bebidas,134,70,baixo,fd
+BEB-009,Cerveja pilsen long neck 355ml,Bebidas,845,312,alto,fd
+BEB-010,Bebida energética 250ml,Bebidas,191,70,baixo,un
+BEB-011,Água de coco 1L Monte Claro,Bebidas,150,100,medio,cx
+BEB-012,Chá mate pronto 1L,Bebidas,136,48,baixo,fd
+BEB-013,Isotônico 500ml,Bebidas,17,,medio,un
+BEB-014,Vinho tinto suave 750ml Três Irmãos,Bebidas,42,22,baixo,un
+BEB-015,Cachaça 965ml,Bebidas,68,33,baixo,un
+BEB-016,Refrigerante cola lata 350ml,Bebidas,127,42,baixo,fd
+BEB-017,Suco néctar 200ml,Bebidas,61,20,baixo,cx
+BEB-018,Água com gás 500ml,Bebidas,148,54,medio,cx
+BEB-019,Vinho branco 750ml Boa Praça,Bebidas,283,91,medio,fd
+BEB-020,Espumante 660ml,Bebidas,771,266,alto,fd
+HIG-001,Sabonete em barra 90g Monte Claro,Higiene Pessoal,175,63,medio,pct
+HIG-002,Shampoo 350ml Vale Verde,Higiene Pessoal,282,117,medio,cx
+HIG-003,Condicionador 350ml,Higiene Pessoal,109,130,alto,pct
+HIG-004,Creme dental 90g,Higiene Pessoal,474,200,alto,fd
+HIG-005,Escova dental macia,Higiene Pessoal,30,24,baixo,cx
+HIG-006,Fio dental 50m Monte Claro,Higiene Pessoal,241,126,medio,cx
+HIG-007,Desodorante aerossol 150ml Três Irmãos,Higiene Pessoal,427,126,alto,fd
+HIG-008,Desodorante roll-on 50ml,Higiene Pessoal,139,70,medio,cx
+HIG-009,Papel higiênico pacote 4 rolos Serra Azul,Higiene Pessoal,456,154,alto,cx
+HIG-010,Papel higiênico pacote 12 rolos,Higiene Pessoal,4,10,baixo,fd
+HIG-011,Absorvente pacote 8un,Higiene Pessoal,157,91,medio,fd
+HIG-012,Fralda infantil pacote M Vale Verde,Higiene Pessoal,234,154,alto,un
+HIG-013,Fralda geriátrica pacote G Monte Claro,Higiene Pessoal,39,28,baixo,cx
+HIG-014,Álcool em gel 500ml,Higiene Pessoal,157,50,baixo,pct
+HIG-015,Sabonete líquido 250ml Monte Claro,Higiene Pessoal,165,115,alto,fd
+HIG-016,Aparelho de barbear 2 lâminas,Higiene Pessoal,455,153,medio,fd
+HIG-017,Creme de barbear 65g Rio Doce,Higiene Pessoal,399,128,medio,pct
+HIG-018,Hidratante corporal 200ml,Higiene Pessoal,369,114,alto,cx
+HIG-019,Protetor solar FPS30 120ml Rio Doce,Higiene Pessoal,268,208,alto,un
+HIG-020,Enxaguante bucal 250ml,Higiene Pessoal,124,63,medio,cx
+LIM-001,Detergente líquido 500ml,Limpeza,0,304,alto,pct
+LIM-002,Sabão em pó 1kg Boa Praça,Limpeza,39,,medio,un
+LIM-003,Sabão líquido 2L Boa Praça,Limpeza,393,150,alto,cx
+LIM-004,Amaciante 2L,Limpeza,0,220,alto,fd
+LIM-005,Água sanitária 1L,Limpeza,679,264,alto,pct
+LIM-006,Desinfetante 1L Três Irmãos,Limpeza,0,170,medio,pct
+LIM-007,Álcool líquido 70% 1L,Limpeza,0,120,alto,un
+LIM-008,Esponja multiuso pacote 3un,Limpeza,65,42,baixo,fd
+LIM-009,Limpador multiuso 500ml,Limpeza,71,44,baixo,pct
+LIM-010,Sabão em barra pacote 5un,Limpeza,841,301,alto,cx
+LIM-011,Palha de aço pacote 8un Monte Claro,Limpeza,522,198,alto,cx
+LIM-012,Saco de lixo 30L pacote 20un,Limpeza,288,88,medio,pct
+LIM-013,Saco de lixo 100L pacote 10un,Limpeza,640,224,alto,fd
+LIM-014,Vassoura de piaçava,Limpeza,34,26,baixo,pct
+LIM-015,Rodo de madeira 40cm,Limpeza,82,40,baixo,fd
+LIM-016,Pano de chão alvejado Boa Praça,Limpeza,160,56,medio,cx
+LIM-017,Balde plástico 10L,Limpeza,549,160,medio,fd
+LIM-018,Desengordurante 500ml,Limpeza,422,162,alto,fd
+LIM-019,Limpa-vidros 500ml,Limpeza,70,24,baixo,un
+LIM-020,Inseticida aerossol 300ml,Limpeza,66,22,baixo,pct
+SNA-001,Biscoito recheado 130g Rio Doce,Snacks e Biscoitos,407,234,alto,pct
+SNA-002,Biscoito cream cracker 400g,Snacks e Biscoitos,16,60,medio,pct
+SNA-003,Biscoito maisena 400g,Snacks e Biscoitos,306,160,medio,fd
+SNA-004,Salgadinho de milho 100g,Snacks e Biscoitos,612,200,alto,cx
+SNA-005,Batata chips 120g,Snacks e Biscoitos,296,130,alto,un
+SNA-006,Amendoim torrado 500g Vale Verde,Snacks e Biscoitos,253,81,medio,cx
+SNA-007,Chocolate em barra 90g,Snacks e Biscoitos,41,20,baixo,un
+SNA-008,Caixa de bombom 250g,Snacks e Biscoitos,68,20,baixo,cx
+SNA-009,Bala sortida pacote 600g,Snacks e Biscoitos,29,,medio,cx
+SNA-010,Goma de mascar display 100un,Snacks e Biscoitos,29,13,baixo,pct
+SNA-011,Pipoca para micro-ondas 100g Monte Claro,Snacks e Biscoitos,19,60,baixo,un
+SNA-012,Torrada integral 160g,Snacks e Biscoitos,431,144,medio,cx
+SNA-013,Barra de cereal 25g,Snacks e Biscoitos,297,126,medio,pct
+SNA-014,Castanha de caju 200g Serra Azul,Snacks e Biscoitos,467,216,alto,un
+SNA-015,Bolo pronto 300g Boa Praça,Snacks e Biscoitos,11,55,baixo,fd
+SNA-016,Rosquinha de leite 300g,Snacks e Biscoitos,216,70,medio,cx
+SNA-017,Biscoito wafer 120g Três Irmãos,Snacks e Biscoitos,246,81,medio,cx
+SNA-018,Cookies 150g,Snacks e Biscoitos,0,33,baixo,fd
+SNA-019,Goiabada 300g,Snacks e Biscoitos,64,42,medio,pct
+SNA-020,Doce de leite 400g,Snacks e Biscoitos,98,55,baixo,pct
+UTI-001,Copo descartável 200ml pacote 100un,Utilidades e Descartáveis,88,33,baixo,cx
+UTI-002,Prato descartável pacote 10un,Utilidades e Descartáveis,559,174,alto,un
+UTI-003,Garfo descartável pacote 50un Boa Praça,Utilidades e Descartáveis,260,105,alto,un
+UTI-004,Guardanapo de papel pacote 50un Serra Azul,Utilidades e Descartáveis,27,144,medio,un
+UTI-005,Papel toalha pacote 2 rolos,Utilidades e Descartáveis,113,40,baixo,cx
+UTI-006,Papel alumínio rolo 30m Rio Doce,Utilidades e Descartáveis,601,252,alto,cx
+UTI-007,Filme de PVC rolo 15m Vale Verde,Utilidades e Descartáveis,83,56,medio,fd
+UTI-008,Pilha alcalina AA pacote 4un Boa Praça,Utilidades e Descartáveis,6,39,baixo,cx
+UTI-009,Pilha alcalina AAA pacote 4un Três Irmãos,Utilidades e Descartáveis,11,49,medio,cx
+UTI-010,Lâmpada LED 9W Três Irmãos,Utilidades e Descartáveis,141,77,medio,fd
+UTI-011,Vela branca pacote 8un Monte Claro,Utilidades e Descartáveis,414,126,alto,pct
+UTI-012,Caixa de fósforos grande,Utilidades e Descartáveis,240,156,alto,un
+UTI-013,Isqueiro grande,Utilidades e Descartáveis,53,24,baixo,cx
+UTI-014,Cola instantânea 20g Três Irmãos,Utilidades e Descartáveis,1054,312,alto,un
+UTI-015,Fita adesiva 45mm Três Irmãos,Utilidades e Descartáveis,151,88,medio,cx
+UTI-016,Bobina de saco plástico 500un,Utilidades e Descartáveis,235,105,medio,cx
+UTI-017,Marmita de alumínio pacote 10un,Utilidades e Descartáveis,160,80,medio,un
+UTI-018,Palito dental caixa 200un Monte Claro,Utilidades e Descartáveis,148,117,medio,un
+UTI-019,Carvão vegetal 3kg Serra Azul,Utilidades e Descartáveis,389,294,alto,un
+UTI-020,Gelo em cubos 5kg,Utilidades e Descartáveis,320,136,medio,cx

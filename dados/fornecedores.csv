@@ -1,0 +1,13 @@
+fornecedor_id,nome,prazo_prometido_dias,condicao_pagamento,pedido_minimo_reais,atraso_medio_dias,entregas_atrasadas_pct
+F01,Indústria Serra Azul Alimentos,4,28 dias,1000,0.4,4
+F02,Vale Verde Bebidas Ltda,4,à vista,500,0.9,1
+F03,Monte Claro Higiene e Limpeza,3,28 dias,800,0.3,0
+F04,Rio Doce Distribuidora de Insumos,11,30 dias,2000,6.0,80
+F05,Boa Praça Atacado de Secos,12,21/28 dias,500,1.1,5
+F06,Três Irmãos Alimentos,9,21/28 dias,1000,0.2,10
+F07,Planalto Bebidas e Conservas,4,28 dias,1500,0.1,11
+F08,Casa Grande Utilidades,12,21/28 dias,500,1.1,3
+F09,Sul Minas Laticínios e Derivados,9,28 dias,2000,6.0,70
+F10,Oeste Papéis e Descartáveis,12,30 dias,500,0.1,7
+F11,Aurora Química Doméstica,7,28 dias,800,1.3,12
+F12,Cerrado Snacks e Doces,7,30/45 dias,1000,0.2,11

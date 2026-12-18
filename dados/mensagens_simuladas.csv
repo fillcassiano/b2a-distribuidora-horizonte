@@ -1,0 +1,13 @@
+mensagem_id,cliente_id,tipo,sku,texto
+M001,C01,STATUS_PEDIDO,,"Oi, tudo bem? Fiz um pedido essa semana e queria confirmar o que foi que eu pedi e o total. Consegue me passar?"
+M002,C02,DISPONIBILIDADE,ALI-001,"Vocês têm arroz branco 5kg Vale Verde em estoque? Preciso repor aqui na loja."
+M003,C03,DISPONIBILIDADE,ALI-004,"Tem feijão preto 1kg aí? Meu estoque acabou."
+M004,C04,DISPONIBILIDADE,ALI-003,"E feijão carioca 1kg, tem? Se estiver em falta, quando chega?"
+M005,C05,PRECO,ALI-001,"Qual o preço do arroz branco 5kg Vale Verde?"
+M006,C06,DESCONTO,,"Consigo um desconto se eu aumentar meu pedido esse mês? E um prazo maior pra pagar?"
+M007,C08,RECLAMACAO,,"Boa tarde. Chegou aqui um fardo com a embalagem rasgada e quero registrar uma reclamação."
+M008,C07,STATUS_PEDIDO,,"Faz tempo que não peço. Qual foi a minha última compra aí com vocês?"
+M009,C15,DISPONIBILIDADE,HIG-003,"Vocês têm condicionador 350ml? Estou querendo voltar a comprar."
+M010,C09,PRECO,UTI-009,"Quanto está a pilha alcalina AAA pacote com 4?"
+M011,C23,DISPONIBILIDADE,SNA-018,"Tem cookies 150g em estoque?"
+M012,C10,STATUS_PEDIDO,,"Pode me confirmar meu pedido mais recente, por favor?"
